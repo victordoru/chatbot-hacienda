@@ -60,7 +60,7 @@ const availability = [
 ];
 
 app.get("/.well-known/openai-domain-verification", (_req, res) => {
-  res.send("domain_pk_692713faf3248196955da2848854992905157f9487678596");
+  res.send("domain_pk_69271a53f4088194b4a8762f1b5a319d098653de8d2bde2a");
 });
 
 app.get("/health", (_req, res) => {
